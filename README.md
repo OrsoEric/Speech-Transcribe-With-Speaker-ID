@@ -101,3 +101,14 @@ Speaker 2: sì
 Speaker 1: sì facciamo un
 livellino e vediamo che che c'è qui
 ```
+
+# Performance
+
+It's a 30B model with 4B experts, it requires a beefy GPU to run.
+
+I run on the 7900XTX 24GB
+
+| Audio Duration [s] | Transcription Time [s] | Real Time Factor [X] |
+|-|-|-|
+| 18s | 7.830s | 2.3X |
+| 56m 10s | 4m 35s | 12.89X |
